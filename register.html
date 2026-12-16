@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../lab3/style.css">
+    <title>Student Directory | Register</title>
+</head>
+<body>
+    <header>
+        <a class="brand" href="profile.html"><span class="logo"></span>Student Directory</a>
+        <nav class="nav" aria-label="Main">
+            <ul> 
+                <li><a href="home.html" class="active" >Home</a></li>
+                <li><a href="register.html" aria-current="page">Register</a></li>
+                <li><a href="student.html">Student</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="page">
+        <h1 class="center">Register a student</h1>
+            <p class="lead center">Add a new student to the directory.</p>
+            
+            <form class="card" action="student.html" method="get">
+                <div class="field">
+                    <lable for="first _name">First name</lable>
+                    <input type="text" id="first_name" name="first_name" autocomplete="given-name" required>
+                </div>
+                <div class="field">
+                 <lable for="last _name">Last name</lable>
+                    <input type="text" id="last_name" name="last_name" autocomplete="family-name" required>
+                </div>
+                <div class="field">
+                   <lable for="email _name">Email name</lable>
+                    <input type="email" id="email_name" name="email_name" autocomplete="email" required>  
+                </div>
+                <button class="btn btn-block" type="submit">Submit</button>
+            </form>
+    </main>
+    <footer>
+        <p>&copy; 2026 Student Directory &middot; Web Development with Flask</p>
+    </footer>
+</body>
+</html>

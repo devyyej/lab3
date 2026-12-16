@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../lab3/style.css">
+    <title>Student Directory | Jane Doe</title>
+</head>
+<body>
+    <header>
+        <a class="brand" href="profile.html"><span class="logo"></span>Student Directory</a>
+        <nav class="nav" aria-label="Main">
+            <ul> 
+                <li><a href="home.html" class="active">Home</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li><a href="student.html">Student</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="page">
+        <h1>Jane Doe</h1>
+        <img src="jane-doe.svg" alt="Profile picture of Jane Doe" width="80" height="80">
+
+        <h2>Student information</h2>
+        <table>
+            <caption>Personal details</caption>
+            <tbody>
+                <tr>
+                    <th scope="row">Student ID</th>
+                   <td>6601001</td>
+                </tr>
+                <tr>
+                    <th scope="row">Email</th>
+                   <td>jane.doe@example.com</td>
+                </tr>
+                <tr>
+                    <th scope="row">Major</th>
+                   <td>Computer Science</td>
+                </tr>
+                <tr>
+                    <th scope="row">Year</th>
+                   <td>2</td>
+                </tr>
+            <tbody>
+                <tr>
+                    <td>Doe, Jane</td>
+                    <td>jane.doe@example.com</td>
+                    <td>Valid</td>
+                    <td><a href="profile.html">View</a></td>
+                </tr>
+                <tr>
+                    <td>Lee, Sam</td>
+                    <td>sam.lee@example.com</td>
+                    <td>invalid</td>
+                    <td><a href="profile.html">View</a></td>
+                </tr>
+            </tbody>
+        </table>
+            
+         <h2>Grade</h2>
+        <table>
+            <caption>Semester 1/2026</caption>
+            <thead>
+                <tr>
+                    <th scope="col">Code</th>
+                    <th scope="col">Course</th>
+                    <th scope="col">Credits</th>
+                    <th scope="col">Grade</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>CS101</td>
+                    <td>Introduction to Programming</td>
+                    <td>3</td>
+                    <td>A</td>
+                </tr>
+                <tr>
+                    <td>MA101</td>
+                    <td>Calculus I</td>
+                    <td>3</td>
+                    <td>B+</td>
+                </tr>
+                <tr>
+                    <td>EN101</td>
+                    <td>English Communication</td>
+                    <td>2</td>
+                    <td>A</td>
+                </tr>
+                <tr>
+                    <td>PH101</td>
+                    <td>Physics I</td>
+                    <td>3</td>
+                    <td>C+</td>
+                </tr>
+            </tbody>   
+            <tfoot>
+                <tr>
+                    <th scope="row" colspan="2">GPA</th>
+                    <td colspan="2">Calculated with Python in Chapter 6</td>
+                </tr>
+            </tfoot> 
+        </table>
+
+    </main>
+    <footer>
+        <p>&copy; 2026 Student Directory &middot; Web Development with Flask</p>
+    </footer>
+</body>
+</html>

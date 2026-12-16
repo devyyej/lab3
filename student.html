@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../lab3/style.css">
+    <title>Student Directory | Register</title>
+</head>
+<body>
+    <header>
+        <a class="brand" href="profile.html"><span class="logo"></span>Student Directory</a>
+        <nav class="nav" aria-label="Main">
+            <ul> 
+                <li><a href="home.html" class="active">Home</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li><a href="student.html" aria-current="page">Student</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="page">
+        <div class="page-header">
+        <h1>Students</h1>
+        <a class="btn" href="register.html">+ Add student</a>
+        </div>
+
+        <table>
+            <caption>Registered student (sample data)</caption>
+            <thead>
+                <tr>
+                    <th scope="col">Name</th>
+                    <th scope="col">Email</th>
+                    <th scope="col">Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><a href="profile.html">Doe, Jane</a></td>
+                    <td>jane.doe@example.com</td>
+                    <td><span class="badge badge-valid"><span class="dot"></span>Valid</span></td>
+                </tr>
+                <tr>
+                    <td><a href="profile.html">Lee, Sam</a></td>
+                    <td>sam.lee@example.com</td>
+                    <td><span class="badge badge-invalid"><span class="dot"></span>invalid</span></td>
+                </tr>
+                <tr>
+                    <td><a href="profile.html">test, test</a></td>
+                    <td>test.test@example.com</td>
+                    <td><span class="badge badge-valid"><span class="dot"></span>Valid</span></td>
+                </tr>
+            </tbody>
+        </table>
+            
+    </main>
+    <footer>
+        <p>&copy; 2026 Student Directory &middot; Web Development with Flask</p>
+    </footer>
+</body>
+</html>

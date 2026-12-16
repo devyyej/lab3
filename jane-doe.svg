@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Jane Doe">
+  <rect width="200" height="200" fill="#1a7694"/>
+  <circle cx="100" cy="78" r="33" fill="#ffffff"/>
+  <path d="M34 200 C34 140 66 118 100 118 C134 118 166 140 166 200 Z" fill="#ffffff"/>
+</svg>
